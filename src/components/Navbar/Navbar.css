@@ -1,0 +1,145 @@
+.navbar-wrapper {
+    padding: 3.5rem 0px;
+    height: 91px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.navbar-wrapper .logo {
+    width: 150px;
+}
+
+.navbar-left {
+    display: flex;
+    gap: 64px;
+    align-items: center;
+}
+
+.logo-link {
+  display: inline-block;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+  line-height: 0;
+}
+
+.navbar-menu {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+    color: black;
+    font-size: 18px;
+}
+
+.menu-link {
+  
+  font-size: 1rem;                
+  font-weight: 400;                 
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  
+  padding-top: 0.5rem;            
+  padding-bottom: 0.5rem;
+  transition: color 0.3s ease, transform 0.2s ease;
+  display: inline-block;
+  position: relative;
+}
+
+.menu-link.active {
+    font-weight: 500;
+    color: #1e40af;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+.navbar-wrapper button {
+    background: transparent;
+    font-size: 16px;
+    color: blue;
+    border: 1px solid tomato;
+    padding: 10px 30px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.language {
+ 
+  display: flex;                     
+  gap: 0.5rem;                        
+  justify-content: center;           
+  align-items: center;                            
+  text-transform: uppercase;         
+  font-size: 1.2rem;          
+  font-weight: 400;
+  letter-spacing: 0.05em;
+
+  text-decoration: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.language-text {
+  display: inline-block;
+  font-weight: 400;
+}
+
+.language-icon {
+  display: inline-flex;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-button {
+  display: flex;              
+  text-decoration: none;
+  font-size: 1.1rem;               
+  font-weight: 400;
+  white-space: nowrap;               
+  justify-content: center;           
+  align-items: center;               
+  gap: 0.1rem;                        
+  width: 170px;                                    
+  padding: 0.5rem 1rem;
+
+  background: transparent;          
+  border: 2px solid rgb(0, 0, 0);           
+  border-radius: 20px;               
+  
+  transition: all 0.3s ease;
+}
+
+.contact-button {
+  display: flex;                      
+  font-size: 1.1rem;                   
+  font-weight: 400;                  
+  color: #ffffff;                   
+  text-decoration: none;
+  white-space: nowrap;
+  justify-content: center;            
+  align-items: center;             
+  width: 170px;                    
+  padding-top: 0.5rem;                
+  padding-bottom: 0.5rem;
+  padding-left: 1rem;               
+  padding-right: 1rem;
+  background: rgb(60, 0, 255);                 
+  border: 2px solid rgb(85, 0, 255);
+  border-radius: 20px;               
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+  background: rgba(255, 255, 255, 0.9); 
+  background: #fbbf24;                
+  color: #1e40af;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(251, 191, 36, 0.4);
+}
